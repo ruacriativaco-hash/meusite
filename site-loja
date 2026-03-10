@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ULTRA Merch</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+background:black;
+color:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+}
+
+.banner{
+background:url("banner.jpg") center/cover;
+height:350px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+.banner h1{
+font-size:40px;
+}
+
+.whatsapp{
+background:#25D366;
+padding:15px 25px;
+border-radius:6px;
+color:white;
+text-decoration:none;
+margin-top:15px;
+}
+
+.section{
+padding:40px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.product{
+background:white;
+padding:15px;
+border-radius:8px;
+text-align:center;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.product img{
+width:100%;
+}
+
+.price{
+font-size:18px;
+font-weight:bold;
+}
+
+button{
+background:black;
+color:white;
+padding:10px 20px;
+border:none;
+cursor:pointer;
+margin-top:10px;
+}
+
+.cart{
+position:fixed;
+right:20px;
+bottom:20px;
+background:black;
+color:white;
+padding:15px;
+border-radius:50%;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">ULTRA</div>
+<div>Carrinho (<span id="cart-count">0</span>)</div>
+</header>
+
+<div class="banner">
+<h1>DÁ VIDA AO TEU DESIGN</h1>
+<p>Personaliza a tua t-shirt</p>
+<a class="whatsapp" href="https://wa.me/351000000000">Pedir via WhatsApp</a>
+</div>
+
+<div class="section">
+
+<h2>Produtos em destaque</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="shirt1.png">
+<h3>Ultra Leo Bear</h3>
+<p class="price">€18</p>
+<button onclick="addToCart()">Comprar</button>
+</div>
+
+<div class="product">
+<img src="shirt2.png">
+<h3>Ultra Red Bear</h3>
+<p class="price">€18</p>
+<button onclick="addToCart()">Comprar</button>
+</div>
+
+<div class="product">
+<img src="shirt3.png">
+<h3>Custom T-Shirt</h3>
+<p class="price">€20</p>
+<button onclick="addToCart()">Comprar</button>
+</div>
+
+</div>
+</div>
+
+<div class="cart">
+🛒
+</div>
+
+<script>
+
+let cart = 0;
+
+function addToCart(){
+cart++;
+document.getElementById("cart-count").innerText = cart;
+}
+
+</script>
+
+</body>
+	</html>
